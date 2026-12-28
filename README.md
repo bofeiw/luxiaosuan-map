@@ -1,6 +1,6 @@
 # 路小算 · 中国高速收费地图
 
-[打开路小算](https://bofeiw.github.io/luxiaosuan-map/)
+[打开路小算](https://luxiaosuan.risingflame.tech/)
 
 查询高速公路每公里费率、免费路段及桥隧费用，对比一类小客车的路线和预估过路费。
 实际费用以收费站结算为准。
