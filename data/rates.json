@@ -1,0 +1,2417 @@
+{
+ "version": "2026-12",
+ "provinces": {
+  "11": {
+   "name": "北京",
+   "rate": 0.5,
+   "special": false,
+   "source": "北京市发改委2020年听证方案",
+   "source_url": "https://fgw.beijing.gov.cn/gzdt/tztg/202004/P020200417617534768463.pdf",
+   "verified": "2026-06-10"
+  },
+  "12": {
+   "name": "天津",
+   "rate": 0.55,
+   "special": false,
+   "source": "津交委/发改委目录清单+京秦高速天津段核定通知",
+   "source_url": "https://jtys.tj.gov.cn/ZWGK6002/ZCWJ_1/WZFWJ/202011/t20201126_4136190.html",
+   "verified": "2026-07-15"
+  },
+  "13": {
+   "name": "河北",
+   "rate": 0.45,
+   "special": false,
+   "source": "冀发改公价〔2024〕1472号等核定文件",
+   "source_url": "https://m.ts.bendibao.com/traffic/30183.shtm",
+   "verified": "2026-06-10"
+  },
+  "14": {
+   "name": "山西",
+   "rate": 0.36,
+   "special": false,
+   "source": "晋政函〔2019〕126号(省政府批复, 2020-01-01执行; 临县政府信息公开全文转载, 省府原链已404)",
+   "source_url": "http://www.linxian.gov.cn/lxxxgk/lxgkzl/lxgkml/zdlyxxgk/shgysyjs/ggjt/202211/t20221118_1712459.html",
+   "verified": "2026-07-18"
+  },
+  "15": {
+   "name": "内蒙古",
+   "rate": 0.4,
+   "special": false,
+   "source": "内交发〔2020〕728号(自治区政府公报2021年第1期全文, 2020-11-16执行)",
+   "source_url": "https://www.nmg.gov.cn/zwgk/zfgb/2021n/202101/202101/t20210122_643243.html",
+   "verified": "2026-07-18"
+  },
+  "21": {
+   "name": "辽宁",
+   "rate": 0.45,
+   "special": false,
+   "source": "辽宁省政府定价经营服务性收费目录清单(2022版)",
+   "source_url": "https://fgw.ln.gov.cn/fgw/attachDir/2022/12/2022120713371336017.pdf",
+   "verified": "2026-07-15"
+  },
+  "22": {
+   "name": "吉林",
+   "rate": 0.45,
+   "special": false,
+   "source": "吉林省高速公路车型分类及通行费收费标准(省政府信息公开)",
+   "source_url": "http://xxgk.jl.gov.cn/szf/gkml/202101/W020210108387404814405.pdf",
+   "verified": "2026-07-15"
+  },
+  "23": {
+   "name": "黑龙江",
+   "rate": 0.45,
+   "special": false,
+   "source": "黑交规〔2020〕3号，黑交规〔2026〕1号延续至2031-04-24（哈尔滨机场专用高速除外）",
+   "source_url": "https://jt.hlj.gov.cn/jt/c105040/202005/31292919/files/20201106145403440.pdf",
+   "verified": "2026-12-28"
+  },
+  "31": {
+   "name": "上海",
+   "rate": 0.6,
+   "special": false,
+   "source": "沪交委/发改委/财政局2020通知+政府定价目录(2026版)",
+   "source_url": "https://www.shanghai.gov.cn/nw12344/20200813/0001-12344_63272.html",
+   "verified": "2026-12-28"
+  },
+  "32": {
+   "name": "江苏",
+   "rate": 0.45,
+   "special": false,
+   "source": "省三厅委2019-12-26调整通知",
+   "source_url": "https://nj.bendibao.com/traffic/201937/69904.shtm",
+   "verified": "2026-06-10"
+  },
+  "33": {
+   "name": "浙江",
+   "rate": 0.4,
+   "special": false,
+   "source": "浙交〔2020〕118号 省交通运输厅/发改委/财政厅",
+   "source_url": "http://jtyst.zj.gov.cn/art/2021/1/11/art_1229346138_59020164.html",
+   "verified": "2026-07-15"
+  },
+  "34": {
+   "name": "安徽",
+   "rate": 0.45,
+   "special": false,
+   "source": "皖交路〔2019〕144号 省交通运输厅/发改委/财政厅",
+   "source_url": "http://fbh.anhuinews.com/project/wjxgzc/201912/t20191230_4555187.html",
+   "verified": "2026-07-15"
+  },
+  "35": {
+   "name": "福建",
+   "rate": 0.55,
+   "special": false,
+   "source": "省交通运输厅涉企收费清单(2024)",
+   "source_url": "https://jtyst.fujian.gov.cn/zwgk/czzj/jtgf/202412/t20241226_6598196.htm",
+   "verified": "2026-07-15"
+  },
+  "36": {
+   "name": "江西",
+   "rate": 0.45,
+   "special": false,
+   "source": "赣交财务字〔2019〕93号(省三厅委, 2019-12-31; 省财政厅官方PDF原件)",
+   "source_url": "https://jxf.jiangxi.gov.cn/jxsczt/zcsd/1861426430337470464/SArpMxZR.pdf",
+   "verified": "2026-07-18"
+  },
+  "37": {
+   "name": "山东",
+   "rate": 0.4,
+   "special": false,
+   "source": "省交通厅客车收费标准信息公开表",
+   "source_url": "https://jtt.shandong.gov.cn/module/download/downfile.jsp?classid=0&filename=a485f71278294cac80ad497605c46294.pdf",
+   "verified": "2026-12-28"
+  },
+  "41": {
+   "name": "河南",
+   "rate": 0.45,
+   "special": false,
+   "source": "豫交文〔2019〕351号(省三厅委, 省厅官网附件扫描件已读图核实)",
+   "source_url": "https://xcoss.henan.gov.cn/typtfile/20260130/d1dcd0d92bc94379b197553c58151a67.pdf",
+   "verified": "2026-07-18"
+  },
+  "42": {
+   "name": "湖北",
+   "rate": 0.55,
+   "special": false,
+   "source": "鄂交发〔2021〕6号附件2(省厅官网原文doc, 2021-01-16施行有效)+鄂政函〔2026〕3/7/8号",
+   "source_url": "http://jtt.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202101/t20210114_3242027.shtml",
+   "verified": "2026-07-18"
+  },
+  "43": {
+   "name": "湖南",
+   "rate": 0.4,
+   "special": false,
+   "source": "省交通运输厅收费标准介绍",
+   "source_url": "http://jtt.hunan.gov.cn/xxgk/jtgf/201011/t20101125_3697870.html",
+   "verified": "2026-07-15"
+  },
+  "44": {
+   "name": "广东",
+   "rate": 0.45,
+   "special": false,
+   "source": "省交通厅2020-01-01计费方式调整通告",
+   "source_url": "https://td.gd.gov.cn/dtxw_n/gdjrxw/content/mpost_2790098.html",
+   "verified": "2026-06-10"
+  },
+  "45": {
+   "name": "广西",
+   "rate": 0.5,
+   "special": false,
+   "source": "桂价费〔2017〕87号 自治区物价局/交通运输厅/财政厅",
+   "source_url": "http://jtt.gxzf.gov.cn/zfxxgk/fdzdgk/zcfg/gfxwj1/t17764743.shtml",
+   "verified": "2026-07-15"
+  },
+  "46": {
+   "name": "海南",
+   "rate": 0.0,
+   "special": true,
+   "source": "海南实行燃油附加费模式,无收费高速",
+   "source_url": "https://www.gov.cn/zhengce/content/2012-08/02/content_5184.htm",
+   "verified": "2026-06-10"
+  },
+  "50": {
+   "name": "重庆",
+   "rate": 0.5,
+   "special": false,
+   "source": "渝合高速一期批复(市物价局/市交委, 市发改委信息公开)+成渝高速重庆段批复同证0.50",
+   "source_url": "http://fzggw.cq.gov.cn/zwxx/xwbd/202003/t20200319_5775498.html",
+   "verified": "2026-07-18"
+  },
+  "51": {
+   "name": "四川",
+   "rate": 0.45,
+   "special": false,
+   "source": "省定价办法+逐路批复",
+   "source_url": "https://jtt.sc.gov.cn/jtt/c101539/zfxxgk_list_5.shtml",
+   "verified": "2026-06-10"
+  },
+  "52": {
+   "name": "贵州",
+   "rate": 0.5,
+   "special": false,
+   "source": "省发改委官网答复(引黔府办发〔2007〕37号/黔府函〔2019〕137号)",
+   "source_url": "https://fgw.guizhou.gov.cn/hdjl/hygq/202106/t20210601_68344515.html",
+   "verified": "2026-07-18"
+  },
+  "53": {
+   "name": "云南",
+   "rate": 0.5,
+   "special": false,
+   "source": "云政发〔2019〕33号 政府定价目录/省交通运输厅公告",
+   "source_url": "http://jtyst.yn.gov.cn/html/2024/xingyexinwen_0117/131074.html",
+   "verified": "2026-07-15"
+  },
+  "54": {
+   "name": "西藏",
+   "rate": 0.0,
+   "special": true,
+   "source": "自治区政府办公厅取消省界收费站实施方案(高等级公路均免费)",
+   "source_url": "https://www.xizang.gov.cn/zwgk/xxfb/zbwj/201911/t20191114_123724.html",
+   "verified": "2026-07-15"
+  },
+  "61": {
+   "name": "陕西",
+   "rate": 0.45,
+   "special": false,
+   "source": "省厅2025-06收费标准公告(陕政函〔2020〕188号)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-17"
+  },
+  "62": {
+   "name": "甘肃",
+   "rate": 0.4,
+   "special": false,
+   "source": "省发改委38条高速收费优化听证方案(2025-09全文PDF)+甘政函〔2024〕127号/〔2020〕117号",
+   "source_url": "http://fzgg.gansu.gov.cn/fzgg/tzgg/202509/174205024/files/44902283e5ec42539b9f4beba75aeaad.pdf",
+   "verified": "2026-07-18"
+  },
+  "63": {
+   "name": "青海",
+   "rate": 0.45,
+   "special": false,
+   "source": "省交通运输厅收费公路车辆通行费收费标准(2024-09)",
+   "source_url": "https://jtyst.qinghai.gov.cn/jtyst/2024-10/24/article_2024102409135533886.html",
+   "verified": "2026-07-17"
+  },
+  "64": {
+   "name": "宁夏",
+   "rate": 0.3,
+   "special": false,
+   "source": "宁价费发〔2005〕130号(现行)+自治区交通运输厅定价办法(2025-10)",
+   "source_url": "https://jtt.nx.gov.cn/zfxxgk/zfxxgkml/gfxwj/202510/t20251014_5053244.html",
+   "verified": "2026-07-15"
+  },
+  "65": {
+   "name": "新疆",
+   "rate": 0.45,
+   "special": false,
+   "source": "厅/发改委批复: G0711巴伦台至梨城南段0.45(2025-01)+G3003乌市绕城西线0.450(2025-03)双证",
+   "source_url": "https://jtyst.xinjiang.gov.cn/xjjtysj/tjgf/202501/c589624b7c3a4355b18905ab2170a123.shtml",
+   "verified": "2026-07-18"
+  }
+ },
+ "road_overrides": [
+  {
+   "ref": "S30",
+   "adcode": "44",
+   "rate": 0,
+   "free": true,
+   "free_section": "惠深沿海高速深圳段（深盐二通道）",
+   "bbox": [
+    114.16,
+    22.54,
+    114.2787,
+    22.67
+   ],
+   "source": "深圳市交通局发布会（广东省交通规划设计研究院转载）",
+   "source_url": "https://www.ghdi.cn/newscentre/info.aspx?itemid=729&lcid=21&parent=",
+   "verified": "2026-12-28",
+   "note": "莲塘—盐田，按盐港东附近划分两段，同为免费。"
+  },
+  {
+   "road_name": "东部过境高速",
+   "adcode": "44",
+   "rate": 0,
+   "free": true,
+   "free_section": "东部过境高速（莲塘—梧桐）",
+   "bbox": [
+    114.154,
+    22.556,
+    114.211,
+    22.62
+   ],
+   "source": "深圳市口岸办 已通车路段说明",
+   "source_url": "https://ka.sz.gov.cn/xxgk/qt/gzdt/content/post_9897847.html",
+   "verified": "2026-12-28",
+   "note": "仅匹配无编号且路名完全一致的已通车部分。"
+  },
+  {
+   "ref": "G30",
+   "adcode": "62",
+   "rate": 0,
+   "free": true,
+   "free_section": "兰州城区段（傅家窑—兰州东）",
+   "bbox": [
+    103.8,
+    35.986,
+    104.005,
+    36.2011
+   ],
+   "source": "甘肃省高速公路运营服务中心 甘政函〔2019〕125号答复",
+   "source_url": "https://www.gsgaosu.cn/hdapp/bas/col_detail2.php?id=MjE2MG1lc3NhZ2U%3D",
+   "verified": "2026-12-28",
+   "note": "傅家窑至新兰州东，北端按OSM标注保守截取。"
+  },
+  {
+   "ref": "G2004",
+   "adcode": "64",
+   "rate": 0,
+   "free": true,
+   "free_section": "银川绕城高速（南、西、北环）",
+   "bbox": [
+    106.03,
+    38.39,
+    106.2786,
+    38.6
+   ],
+   "source": "宁夏交投2025年募集说明书第56页，南、西、北绕城53.87公里免费",
+   "source_url": "https://static.sse.com.cn/bond/bridge2/disclosure/announcement/c/202506/6ea5a4_20250624_4GFL.pdf#page=56",
+   "verified": "2026-12-28",
+   "note": "东绕城不在内。北端按主线收费设施切分。"
+  },
+  {
+   "ref": "G2004",
+   "adcode": "64",
+   "rate": 0,
+   "free": true,
+   "free_section": "银川绕城高速（南、西、北环）",
+   "bbox": [
+    106.2786,
+    38.39,
+    106.28645,
+    38.41
+   ],
+   "source": "宁夏交投2025年募集说明书第56页，南环至银川南环站",
+   "source_url": "https://static.sse.com.cn/bond/bridge2/disclosure/announcement/c/202506/6ea5a4_20250624_4GFL.pdf#page=56",
+   "verified": "2026-12-28"
+  },
+  {
+   "ref": "G1816",
+   "adcode": "64",
+   "rate": 0,
+   "free": true,
+   "free_section": "银川绕城高速（南、西、北环）",
+   "bbox": [
+    106.04,
+    38.4532,
+    106.095,
+    38.581
+   ],
+   "source": "宁夏交投2025年募集说明书第56页，西环与乌玛高速共线段",
+   "source_url": "https://static.sse.com.cn/bond/bridge2/disclosure/announcement/c/202506/6ea5a4_20250624_4GFL.pdf#page=56",
+   "verified": "2026-12-28"
+  },
+  {
+   "ref": "S30",
+   "adcode": "44",
+   "rate": 0,
+   "free": true,
+   "free_section": "惠深沿海高速深圳段（盐坝高速）",
+   "bbox": [
+    114.2787,
+    22.54,
+    114.50305,
+    22.67
+   ],
+   "source": "深圳市政府高速公路信息公开",
+   "source_url": "https://www.sz.gov.cn/xxgk/sydwxxgk/jt/gsgl/",
+   "verified": "2026-12-28",
+   "note": "盐田港至白沙湾，按坝光主线收费站切分，惠州段不在本规则内。2016-02-07起盐坝高速免费。"
+  },
+  {
+   "ref": "G0422",
+   "adcode": "44",
+   "rate": 0,
+   "free": true,
+   "free_section": "盐排高速（盐田港—排榜）",
+   "bbox": [
+    114.15,
+    22.55,
+    114.27,
+    22.6571
+   ],
+   "source": "深圳市政府高速公路信息公开",
+   "source_url": "https://www.sz.gov.cn/xxgk/sydwxxgk/jt/gsgl/",
+   "verified": "2026-12-28",
+   "note": "2016-02-07起，排榜以北博深高速不在此范围。"
+  },
+  {
+   "ref": "S31",
+   "adcode": "44",
+   "rate": 0,
+   "free": true,
+   "free_section": "龙大高速罗田以南段",
+   "bbox": [
+    113.85,
+    22.65,
+    113.99,
+    22.8357
+   ],
+   "source": "深圳市政府高速公路信息公开",
+   "source_url": "https://www.sz.gov.cn/xxgk/sydwxxgk/jt/gsgl/",
+   "verified": "2026-12-28",
+   "note": "罗田主线收费站以南，北段仍收费。"
+  },
+  {
+   "ref": "G94",
+   "adcode": "44",
+   "rate": 0,
+   "free": true,
+   "free_section": "梅观高速观澜以南段",
+   "bbox": [
+    114.018,
+    22.57,
+    114.065,
+    22.726
+   ],
+   "source": "深圳市政府高速公路信息公开",
+   "source_url": "https://www.sz.gov.cn/xxgk/sydwxxgk/jt/gsgl/",
+   "verified": "2026-12-28",
+   "note": "观澜互通以南，北段仍收费。"
+  },
+  {
+   "ref": "S33",
+   "adcode": "44",
+   "rate": 0,
+   "free": true,
+   "free_section": "南光高速（南头—松岗）",
+   "bbox": [
+    113.84,
+    22.54,
+    113.97,
+    22.84
+   ],
+   "source": "深圳市政府高速公路信息公开",
+   "source_url": "https://www.sz.gov.cn/xxgk/sydwxxgk/jt/gsgl/",
+   "verified": "2026-12-28",
+   "note": "2016-02-07起。"
+  },
+  {
+   "ref": "S28",
+   "adcode": "44",
+   "rate": 0,
+   "free": true,
+   "free_section": "水官高速",
+   "bbox": [
+    114.09,
+    22.62,
+    114.21,
+    22.7
+   ],
+   "source": "深圳市政府高速公路信息公开",
+   "source_url": "https://www.sz.gov.cn/xxgk/sydwxxgk/jt/gsgl/",
+   "verified": "2026-12-28",
+   "note": "2026-04-26起。"
+  },
+  {
+   "ref": "S29",
+   "adcode": "44",
+   "rate": 0,
+   "free": true,
+   "free_section": "清平高速一期及二期南段",
+   "bbox": [
+    114.075,
+    22.56,
+    114.107,
+    22.71
+   ],
+   "source": "深圳市政府高速公路信息公开",
+   "source_url": "https://www.sz.gov.cn/xxgk/sydwxxgk/jt/gsgl/",
+   "verified": "2026-12-28",
+   "note": "一期2026-07-07起，二期南段2018-05-01起；不含从莞深段。"
+  },
+  {
+   "ref": "S4",
+   "adcode": "44",
+   "rate": 0,
+   "free": true,
+   "free_section": "华南快速路一期（岑村—土华）",
+   "bbox": [
+    113.32,
+    23.0701,
+    113.38,
+    23.16325
+   ],
+   "source": "广州市交通运输局 华南快速路一期停止收费通告",
+   "source_url": "https://jtj.gz.gov.cn/gkmlpt/content/10/10954/post_10954672.html",
+   "verified": "2026-12-28",
+   "note": "2026-08-08起，不含二期及南延线。"
+  },
+  {
+   "ref": "S15",
+   "adcode": "44",
+   "rate": 0,
+   "free": true,
+   "free_section": "广州北环高速（沙贝—广氮）",
+   "bbox": [
+    113.194,
+    23.15,
+    113.393,
+    23.19
+   ],
+   "source": "广州市交通运输局 广州环城高速项目概况 §1.2.1–2",
+   "source_url": "https://jtj.gz.gov.cn/attachment/7/7944/7944565/10592722.pdf#page=14",
+   "verified": "2026-12-28",
+   "note": "2024-03-23起，与S81共线。"
+  },
+  {
+   "ref": "S81",
+   "adcode": "44",
+   "rate": 0,
+   "free": true,
+   "free_section": "广州环城高速东南西环",
+   "bbox": [
+    113.18,
+    23.04,
+    113.41,
+    23.18
+   ],
+   "source": "广州市交通运输局 广州环城高速项目概况 §1.2.1–2",
+   "source_url": "https://jtj.gz.gov.cn/attachment/7/7944/7944565/10592722.pdf#page=14",
+   "verified": "2026-12-28",
+   "note": "2007-09-21起。"
+  },
+  {
+   "ref": "S15",
+   "adcode": "44",
+   "rate": 0,
+   "free": true,
+   "free_section": "广佛高速（沙贝—谢边）",
+   "bbox": [
+    113.1,
+    23.071,
+    113.194,
+    23.17
+   ],
+   "source": "广州市交通运输局 广佛高速停收公告",
+   "source_url": "https://jtj.gz.gov.cn/gkmlpt/content/8/8092/post_8092125.html",
+   "verified": "2026-12-28",
+   "note": "2022-03-03起，谢边以南不含在内。"
+  },
+  {
+   "ref": "S18",
+   "adcode": "42",
+   "rate": 0,
+   "free": true,
+   "free_section": "武汉天河机场高速",
+   "bbox": [
+    114.16,
+    30.62,
+    114.26,
+    30.78
+   ],
+   "source": "湖北省交通运输厅 天河机场高速公路停止收费通告",
+   "source_url": "https://www.huangpi.gov.cn/ywdt/gsgg/202506/t20250617_2596467.html",
+   "verified": "2026-12-28",
+   "note": "2025-06-19起。"
+  },
+  {
+   "ref": "S1",
+   "adcode": "42",
+   "rate": 0,
+   "free": true,
+   "free_section": "岱黄高速",
+   "bbox": [
+    114.28,
+    30.65,
+    114.35,
+    30.86
+   ],
+   "source": "湖北省交通运输厅 岱黄高速公路停止收费通告",
+   "source_url": "https://jtt.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202512/t20251208_5829106.shtml",
+   "verified": "2026-12-28",
+   "note": "2025-12-14起，保留收费设施。"
+  },
+  {
+   "ref": "G50",
+   "adcode": "42",
+   "rate": 0,
+   "free": true,
+   "free_section": "武黄高速（武东至大广高速共线起点）",
+   "bbox": [
+    114.5525,
+    30.23,
+    115.027,
+    30.47
+   ],
+   "source": "武汉市政府 武黄高速停止收费公告（不含鄂东大桥共线段）",
+   "source_url": "https://www.wuhan.gov.cn/sy/whyw/202212/t20221209_2113242.shtml",
+   "verified": "2026-12-28",
+   "note": "2022-12-11起，不含鄂东大桥3.98公里共线段。"
+  },
+  {
+   "ref": "G6021",
+   "adcode": "43",
+   "rate": 0,
+   "free": true,
+   "free_section": "长永高速（长沙—永安）",
+   "bbox": [
+    113.064,
+    28.201,
+    113.2832,
+    28.25
+   ],
+   "source": "湖南省交通运输厅 长永高速公路收费期满处置通知",
+   "source_url": "https://jtt.hunan.gov.cn/jtt/xxgk/jtgf/202510/t20251027_33833927.html",
+   "verified": "2026-12-28",
+   "note": "2025-11-02起，长沙站至G4连接线0.575公里仍收费。"
+  },
+  {
+   "ref": "G5",
+   "adcode": "51",
+   "rate": 0,
+   "free": true,
+   "free_section": "老成绵高速（白鹤林—磨家）",
+   "bbox": [
+    104.16,
+    30.76395,
+    104.583,
+    31.421
+   ],
+   "source": "四川省交通运输厅停收公告（湖南省交通运输厅报道佐证）",
+   "source_url": "https://jtt.hunan.gov.cn/jtt/xxgk/gzdt/mtkjt/202510/t20251029_33835877.html",
+   "verified": "2026-12-28",
+   "note": "仅老成绵G5/G93共线段，不含扩容线。"
+  },
+  {
+   "ref": "S57",
+   "adcode": "51",
+   "rate": 0,
+   "free": true,
+   "free_section": "成都城北出口高速",
+   "bbox": [
+    104.08,
+    30.68,
+    104.18,
+    30.77
+   ],
+   "source": "四川省交通运输厅停收公告（湖南省交通运输厅报道佐证）",
+   "source_url": "https://jtt.hunan.gov.cn/jtt/xxgk/gzdt/mtkjt/202510/t20251029_33835877.html",
+   "verified": "2026-12-28",
+   "note": "城北出口至白鹤林。"
+  },
+  {
+   "ref": "G42",
+   "adcode": "32",
+   "rate": 0,
+   "free": true,
+   "free_section": "南京绕城公路（马群—刘村）",
+   "bbox": [
+    118.664,
+    31.94,
+    118.895,
+    32.0605
+   ],
+   "source": "江苏省政协 南京绕城公路撤站说明；南京市交通局路段范围",
+   "source_url": "https://www.jszx.gov.cn/wylz/zxta/2020ta/202205/t20220525_54863.html",
+   "verified": "2026-12-28",
+   "note": "不含绕越高速和三桥。段界见 https://jtj.nanjing.gov.cn/njsjtysj/202511/t20251105_5683755.html"
+  },
+  {
+   "ref": "G36",
+   "adcode": "32",
+   "rate": 0,
+   "free": true,
+   "free_section": "南京绕城公路（东杨坊—马群）",
+   "bbox": [
+    118.86,
+    32.059,
+    118.91,
+    32.0962
+   ],
+   "source": "江苏省政协 南京绕城公路撤站说明；南京市交通局路段范围",
+   "source_url": "https://www.jszx.gov.cn/wylz/zxta/2020ta/202205/t20220525_54863.html",
+   "verified": "2026-12-28",
+   "note": "不含二桥。段界见 https://jtj.nanjing.gov.cn/njsjtysj/202511/t20251105_5683755.html"
+  },
+  {
+   "ref": "G6",
+   "adcode": "63",
+   "rate": 0,
+   "free": true,
+   "free_section": "西宁北线（峡口—多巴）",
+   "bbox": [
+    101.443,
+    36.56,
+    101.895,
+    36.7
+   ],
+   "source": "青海省交通运输厅 环西宁免费通行范围（青政办〔2015〕164号）",
+   "source_url": "https://jtyst.qinghai.gov.cn/jtyst/2022-09/09/article_2022121719285242437.html",
+   "verified": "2026-12-28",
+   "note": "不向东延伸至平安收费段。"
+  },
+  {
+   "ref": "G0612",
+   "adcode": "63",
+   "rate": 0,
+   "free": true,
+   "free_section": "西宁南绕城（杨沟湾—多巴）",
+   "bbox": [
+    101.443,
+    36.51,
+    101.894,
+    36.69
+   ],
+   "source": "青海省交通运输厅 环西宁免费通行范围（青政办〔2015〕164号）",
+   "source_url": "https://jtyst.qinghai.gov.cn/jtyst/2022-09/09/article_2022121719285242437.html",
+   "verified": "2026-12-28",
+   "note": "不含南绕城东延及西塔高速。"
+  },
+  {
+   "ref": "S15",
+   "adcode": "44",
+   "rate": 0.6,
+   "bbox": [
+    113.393,
+    23.13,
+    113.496,
+    23.17
+   ],
+   "source": "广东省交通运输厅 广深高速公路客车分段计费标准表（广氮—火村）",
+   "source_url": "https://td.gd.gov.cn/attachment/0/401/401600/3086972.pdf",
+   "verified": "2026-12-28"
+  },
+  {
+   "ref": "G4",
+   "adcode": "44",
+   "rate": 0.6,
+   "bbox": [
+    113.493,
+    22.51,
+    114.07,
+    23.148
+   ],
+   "source": "广东省交通运输厅 广深高速公路客车分段计费标准表（火村—皇岗）",
+   "source_url": "https://td.gd.gov.cn/attachment/0/401/401600/3086972.pdf",
+   "verified": "2026-12-28"
+  },
+  {
+   "ref": "G4",
+   "adcode": "11",
+   "rate": 0.32,
+   "source": "北京市发改委2020年听证方案(京港澳高速北京段)",
+   "source_url": "https://fgw.beijing.gov.cn/gzdt/tztg/202004/P020200417617534768463.pdf",
+   "verified": "2026-06-10"
+  },
+  {
+   "ref": "G8513",
+   "adcode": "51",
+   "rate": 0.93,
+   "source": "川交通厅/发改委/财政厅《关于九绵高速公路收取车辆通行费的批复》(2026-01-01起收费)",
+   "source_url": "https://m.gmw.cn/2025-12/16/content_1304266469.htm",
+   "verified": "2026-07-17",
+   "note": "九绵高速245.8km非ETC一类车0.93, ETC前5年约0.69; 光明网/成都本地宝/省厅通车公告多源一致; probe G8513@51=502要素纯段(绵阳—九寨沟), 无需bbox"
+  },
+  {
+   "ref": "S7",
+   "adcode": "51",
+   "rate": 1.08,
+   "bbox": [
+    103.55,
+    28.97,
+    103.79,
+    29.6
+   ],
+   "source": "四川省交通运输厅《乐西高速公路乐马段收费信息》(2025-03信息公开, 2025-02-14起收费30年)",
+   "source_url": "https://jtt.sc.gov.cn/jtt/c101539/2025/3/3/d6d969df3f054e1eb9755d8e4e64060d.shtml",
+   "verified": "2026-07-18",
+   "note": "乐西乐马段84.10km非ETC一类车1.08(ETC首5年0.72); OSM为S7成会高速冷山枢纽—武圣枢纽, 官方7收费站全部落此走廊、中心线75.8km≈官方75.76km; probe inside=305; 曾误判为S76沐马高速已澄清(S76是仁沐新马边支线)"
+  },
+  {
+   "ref": "S7",
+   "adcode": "51",
+   "rate": 0.71,
+   "bbox": [
+    103.5,
+    28.82,
+    103.78,
+    28.97
+   ],
+   "source": "仁沐新高速通行费标准(2024-03-23起, 一类车0.71; 屏山县政府网转载+腾讯/成都商报/网易多源一致)",
+   "source_url": "https://news.qq.com/rain/a/20240322A0B3BN00",
+   "verified": null,
+   "note": "武圣枢纽—马边段: OSM标S7但物理上是仁沐新马边支线, 按仁沐新0.71; 省厅直发原文未获直链故verified:null; probe inside=72; 马边以南乐西新段(2026-01试运营)无批复维持省值"
+  },
+  {
+   "ref": "S76",
+   "adcode": "51",
+   "rate": 0.71,
+   "source": "仁沐新高速通行费标准(同上, 两独立来源一致+县政府网转载)",
+   "source_url": "https://news.qq.com/rain/a/20240322A0B3BN00",
+   "verified": null,
+   "note": "沐马高速(沐川枢纽—武圣枢纽)是仁沐新马边支线的一部分; 川内S76全为此段(probe x64)无需bbox; 待省厅直发原文后转verified"
+  },
+  {
+   "ref": "G4218",
+   "adcode": "51",
+   "rate": 0.73,
+   "source": "川交发〔2019〕42号(雅康高速公路收取车辆通行费的批复, 2019-11-20起)",
+   "source_url": "https://jtys.chengdu.gov.cn/cdjtysWap/c148660/2021-07/28/content_b876d34f86a446b891dba2ac08e298cb.shtml",
+   "verified": "2026-07-17",
+   "note": "雅康高速130.14km一类车0.73(桥隧比82%); 成都市交通运输局官网直证+康巴传媒/卡车之家; probe G4218@51=356要素纯段(雅安—康定), 无需bbox"
+  },
+  {
+   "ref": "S2",
+   "adcode": "31",
+   "rate": 0,
+   "free": true,
+   "free_section": "沪芦高速（客车）",
+   "source": "上海市交通委知识库(2020-05-06起S2沪芦高速客车免费, 含人工车道)",
+   "source_url": "https://jtw.sh.gov.cn/zsk/20241104/359fce625b324179a2599cbe8e9b59aa.html",
+   "verified": "2026-07-18",
+   "note": "免费路段机制(TECH-DEBT #7): 客车免收S2段通行费; probe S2@31 x204纯段; 此前按省0.60高估约25元/程"
+  },
+  {
+   "ref": "G40",
+   "adcode": "31",
+   "rate": 0,
+   "bbox": [
+    121.65,
+    31.3,
+    121.73,
+    31.388
+   ],
+   "crossing": "上海长江隧道",
+   "source": "沪交委等三部门收费通知附件二",
+   "source_url": "https://www.shanghai.gov.cn/nw12344/20200813/0001-12344_63272.html",
+   "verified": "2026-12-28"
+  },
+  {
+   "ref": "G40",
+   "adcode": "31",
+   "rate": 0,
+   "bbox": [
+    121.7,
+    31.388,
+    121.8,
+    31.506
+   ],
+   "crossing": "上海长江大桥",
+   "source": "沪交委等三部门收费通知附件二",
+   "source_url": "https://www.shanghai.gov.cn/nw12344/20200813/0001-12344_63272.html",
+   "verified": "2026-12-28"
+  },
+  {
+   "ref": "G2",
+   "adcode": "32",
+   "rate": 0,
+   "bbox": [
+    120.25,
+    31.931,
+    120.28,
+    31.966
+   ],
+   "crossing": "江阴大桥",
+   "source": "江苏三部门江阴靖江过江通道征费函附件(2026-09-21)",
+   "source_url": "https://jtyst.jiangsu.gov.cn/module/download/downfile.jsp?classid=0&filename=c6698ed255d6487cb345d43512f499ad.pdf",
+   "verified": "2026-12-28"
+  },
+  {
+   "ref": "S90",
+   "adcode": "32",
+   "rate": 0,
+   "bbox": [
+    120.2,
+    31.908,
+    120.24,
+    31.966
+   ],
+   "crossing": "江阴靖江长江隧道",
+   "source": "江苏三部门江阴靖江过江通道征费函附件(2026-09-21)",
+   "source_url": "https://jtyst.jiangsu.gov.cn/module/download/downfile.jsp?classid=0&filename=c6698ed255d6487cb345d43512f499ad.pdf",
+   "verified": "2026-12-28"
+  },
+  {
+   "ref": "S90",
+   "adcode": "32",
+   "rate": 0.55,
+   "bbox": [
+    120.2,
+    31.79,
+    120.28,
+    32.04
+   ],
+   "source": "江苏三部门江阴靖江长江隧道南北接线征费函附件(2026-09-21)",
+   "source_url": "https://jtyst.jiangsu.gov.cn/module/download/downfile.jsp?classid=0&filename=c6698ed255d6487cb345d43512f499ad.pdf",
+   "verified": "2026-12-28"
+  },
+  {
+   "ref": "G2",
+   "adcode": "32",
+   "rate": 0.55,
+   "bbox": [
+    120.2,
+    31.966,
+    120.26,
+    32.131
+   ],
+   "source": "江苏三部门广靖高速公路征费函附件(2026-09-21)",
+   "source_url": "https://jtyst.jiangsu.gov.cn/module/download/downfile.jsp?classid=0&filename=c6698ed255d6487cb345d43512f499ad.pdf",
+   "verified": "2026-12-28"
+  },
+  {
+   "ref": "G15",
+   "adcode": "37",
+   "rate": 0.5,
+   "bbox": [
+    119.2,
+    35.0,
+    120.35,
+    36.5
+   ],
+   "source": "鲁交财〔2025〕99/100号(沈海高速南村至青岛日照界/两城至汾水改扩建段通行费标准, 2025-12-26起试行)",
+   "source_url": "https://jtt.shandong.gov.cn/art/2025/12/23/art_100506_10327419.html",
+   "verified": "2026-07-17",
+   "note": "两段相连合并一条; 7座及以下0.4→0.5; 99号费率经半岛/腾讯新闻附表核对, 100号文本费率在附件图片、同日媒体转述一致; bbox=南村枢纽—绣针河(苏鲁界), probe inside=440 outside=353(全部为南村以北烟台方向)"
+  },
+  {
+   "ref": "G2",
+   "adcode": "32",
+   "rate": 0.55,
+   "bbox": [
+    118.25,
+    32.38,
+    119.66,
+    34.55
+   ],
+   "source": "苏政复〔2023〕14号(京沪高速公路沂淮江段改扩建项目开征车辆通行费的批复)",
+   "source_url": "https://www.jiangsu.gov.cn/art/2023/6/29/art_84418_10937040.html",
+   "verified": "2026-07-17",
+   "note": "一至四类客车0.55/0.825/1.1/1.1; 新沂—淮安—江都259.5km四改八(2023-06通车); bbox=新沂(苏鲁界)—江都枢纽, probe inside=1717 outside=1456(全部为lng>119.66或lat<32.38的苏南/江都以东段)"
+  },
+  {
+   "ref": "G5",
+   "adcode": "61",
+   "rate": 0.5,
+   "bbox": [
+    105.9,
+    32.5,
+    108.95,
+    34.05
+   ],
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第13-14行西汉/汉宁)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-17",
+   "note": "西汉(涝峪-金水)+汉宁(金水-宁强)同档0.5合并一条; bbox=涝峪立交以南秦岭汉中段, probe inside=1291 outside=440(涝峪以北关中/西禹段属0.4或0.6档, 未录)"
+  },
+  {
+   "ref": "G6522",
+   "adcode": "61",
+   "rate": 0.4,
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第7-9行西延/延靖/西铜)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-17",
+   "note": "延西高速(西安—延安)全ref在陕均0.4档, 无需bbox; probe G6522@61=833要素"
+  },
+  {
+   "ref": "S101",
+   "adcode": "63",
+   "rate": 0.75,
+   "source": "青海省交通运输厅收费公路车辆通行费收费标准(2024-09, 西宁至互助段)",
+   "source_url": "https://jtyst.qinghai.gov.cn/jtyst/2024-10/24/article_2024102409135533886.html",
+   "verified": "2026-07-17",
+   "note": "西互高速全省最高档0.75; probe S101@63=100要素纯段(lng101.86-102.05), 无需bbox"
+  },
+  {
+   "ref": "G213",
+   "adcode": "63",
+   "rate": 0.55,
+   "source": "青海省交通运输厅收费公路车辆通行费收费标准(2024-09, 乐都至化隆段)",
+   "source_url": "https://jtyst.qinghai.gov.cn/jtyst/2024-10/24/article_2024102409135533886.html",
+   "verified": "2026-07-17",
+   "note": "乐化高速0.55; 青海G213 motorway要素全部为乐化走廊(probe 175要素 lat36.13-36.47), 无需bbox"
+  },
+  {
+   "ref": "G0611",
+   "adcode": "63",
+   "rate": 0.55,
+   "bbox": [
+    100.85,
+    37.36,
+    101.75,
+    38.0
+   ],
+   "source": "青海省交通运输厅收费公路车辆通行费收费标准(2024-09, 扁都口至门源段)",
+   "source_url": "https://jtyst.qinghai.gov.cn/jtyst/2024-10/24/article_2024102409135533886.html",
+   "verified": "2026-07-17",
+   "note": "扁门段0.55; bbox=门源以北至甘青界, probe inside=164 outside=618(门源以南大通/西宁方向属0.48/0.45档, 未录)"
+  },
+  {
+   "ref": "G22",
+   "adcode": "61",
+   "rate": 0.6,
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第35行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "宜富高速全ref单档; probe x835"
+  },
+  {
+   "ref": "G40",
+   "adcode": "61",
+   "rate": 0.6,
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第36-37行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "西商+商界高速(沪陕陕西段)全ref单档; probe x943"
+  },
+  {
+   "ref": "G7011",
+   "adcode": "61",
+   "rate": 0.6,
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第42-43行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "西略+白泉高速(十天陕西段)全ref单档; probe x1824"
+  },
+  {
+   "ref": "G6521",
+   "adcode": "61",
+   "rate": 0.6,
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第44-50行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "榆蓝高速(渭玉/榆绥/绥延/黄蒲/延黄)全ref单档; probe x1426"
+  },
+  {
+   "ref": "G1812",
+   "adcode": "61",
+   "rate": 0.6,
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第51-52行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "榆神+神府高速全ref单档; probe x535"
+  },
+  {
+   "ref": "G2211",
+   "adcode": "61",
+   "rate": 0.6,
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第40-41行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "延志吴+延延高速全ref单档; probe x578"
+  },
+  {
+   "ref": "G3511",
+   "adcode": "61",
+   "rate": 0.6,
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第53-55行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "铜旬/旬凤/合铜高速全ref单档; probe x913"
+  },
+  {
+   "ref": "G4213",
+   "adcode": "61",
+   "rate": 0.6,
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第57行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "安平高速全ref单档; probe x269"
+  },
+  {
+   "ref": "G85",
+   "adcode": "61",
+   "rate": 0.6,
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第31-33,66行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "宝汉/汉川/宝坪高速(银昆陕西段)全ref单档; probe x1054"
+  },
+  {
+   "ref": "S23",
+   "adcode": "61",
+   "rate": 0.6,
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第56行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "吴定高速全ref单档; probe x346"
+  },
+  {
+   "ref": "S1",
+   "adcode": "61",
+   "rate": 0.6,
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第58行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "机场高速全ref单档; probe x21"
+  },
+  {
+   "ref": "S30",
+   "adcode": "61",
+   "rate": 0.6,
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第60行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "水阳高速全ref单档; probe x275"
+  },
+  {
+   "ref": "S11",
+   "adcode": "61",
+   "rate": 0.6,
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第61行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "神佳米高速全ref单档; probe x228"
+  },
+  {
+   "ref": "G6911",
+   "adcode": "61",
+   "rate": 0.6,
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第62行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "平镇高速全ref单档; probe x251"
+  },
+  {
+   "ref": "S15",
+   "adcode": "61",
+   "rate": 0.6,
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第63行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "子姚高速全ref单档; probe x268"
+  },
+  {
+   "ref": "S28",
+   "adcode": "61",
+   "rate": 0.6,
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第65,73行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "太凤+眉太高速全ref单档; probe x427"
+  },
+  {
+   "ref": "S14",
+   "adcode": "61",
+   "rate": 0.6,
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第67行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "清子高速全ref单档; probe x70"
+  },
+  {
+   "ref": "S27",
+   "adcode": "61",
+   "rate": 0.6,
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第68行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "古镇高速全ref单档; probe x95"
+  },
+  {
+   "ref": "S13",
+   "adcode": "61",
+   "rate": 0.6,
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第69-70行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "韦罗+澄韦高速全ref单档; probe x225"
+  },
+  {
+   "ref": "S21",
+   "adcode": "61",
+   "rate": 0.6,
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第71行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "宁石高速全ref单档; probe x141"
+  },
+  {
+   "ref": "S25",
+   "adcode": "61",
+   "rate": 0.6,
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第72行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "麟法高速全ref单档; probe x115"
+  },
+  {
+   "ref": "S12",
+   "adcode": "61",
+   "rate": 0.7,
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第76行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "榆佳高速全ref单档; probe x294"
+  },
+  {
+   "ref": "S02",
+   "adcode": "61",
+   "rate": 0.7,
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第78行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "南环高速(鄠邑-蓝田)全ref单档; probe x140"
+  },
+  {
+   "ref": "G4015",
+   "adcode": "61",
+   "rate": 0.7,
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第79行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "丹宁东高速(高坝-竹林关)全ref单档; probe x168"
+  },
+  {
+   "ref": "G30",
+   "adcode": "61",
+   "rate": 0.4,
+   "bbox": [
+    106.55,
+    34.2,
+    107.36,
+    34.7
+   ],
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第4行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "宝天西段(陕甘界-虢镇东); probe inside=337, 边界按地名geocode+0.05°校准"
+  },
+  {
+   "ref": "G30",
+   "adcode": "61",
+   "rate": 0.6,
+   "bbox": [
+    107.36,
+    34.1,
+    108.8,
+    34.5
+   ],
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第28-30行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "宝天东+西宝(虢镇东-三桥外); probe inside=230, 边界按地名geocode+0.05°校准"
+  },
+  {
+   "ref": "G30",
+   "adcode": "61",
+   "rate": 0.5,
+   "bbox": [
+    109.1,
+    34.28,
+    109.3,
+    34.48
+   ],
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第15行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "西临(灞桥-兵马俑); probe inside=63, 边界按地名geocode+0.05°校准"
+  },
+  {
+   "ref": "G30",
+   "adcode": "61",
+   "rate": 0.6,
+   "bbox": [
+    109.3,
+    34.3,
+    110.45,
+    34.75
+   ],
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第27行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "西渭(兵马俑-潼关); probe inside=243, 边界按地名geocode+0.05°校准"
+  },
+  {
+   "ref": "G65",
+   "adcode": "61",
+   "rate": 0.4,
+   "bbox": [
+    108.0,
+    36.72,
+    110.0,
+    39.05
+   ],
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第5-6行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "延靖+榆靖(延安北-陕蒙界); probe inside=711, 边界按地名geocode+0.05°校准"
+  },
+  {
+   "ref": "G65",
+   "adcode": "61",
+   "rate": 0.6,
+   "bbox": [
+    108.5,
+    34.4,
+    109.85,
+    36.72
+   ],
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第21-22,26行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "西耀/黄延(西安北-延安北); probe inside=900, 边界按地名geocode+0.05°校准"
+  },
+  {
+   "ref": "G65",
+   "adcode": "61",
+   "rate": 0.6,
+   "bbox": [
+    108.95,
+    34.03,
+    109.15,
+    34.185
+   ],
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第23行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "西镇(曲江-太乙宫); probe inside=54, 边界按地名geocode+0.05°校准"
+  },
+  {
+   "ref": "G65",
+   "adcode": "61",
+   "rate": 0.5,
+   "bbox": [
+    108.75,
+    33.1,
+    109.35,
+    34.03
+   ],
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第16行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "西镇(太乙宫-小河,含终南山隧道); probe inside=545, 边界按地名geocode+0.05°校准"
+  },
+  {
+   "ref": "G65",
+   "adcode": "61",
+   "rate": 0.6,
+   "bbox": [
+    108.7,
+    32.75,
+    109.2,
+    33.1
+   ],
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第34行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "安川(小河-五里); probe inside=159, 边界按地名geocode+0.05°校准"
+  },
+  {
+   "ref": "G65",
+   "adcode": "61",
+   "rate": 0.7,
+   "bbox": [
+    107.95,
+    32.1,
+    108.95,
+    32.75
+   ],
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第74行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "安毛(五里-陕川界); probe inside=356, 边界按地名geocode+0.05°校准"
+  },
+  {
+   "ref": "G70",
+   "adcode": "61",
+   "rate": 0.4,
+   "bbox": [
+    108.05,
+    34.32,
+    108.82,
+    34.72
+   ],
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第10行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "西长(六村堡-永寿南); probe inside=93, 边界按地名geocode+0.05°校准"
+  },
+  {
+   "ref": "G70",
+   "adcode": "61",
+   "rate": 0.5,
+   "bbox": [
+    107.65,
+    34.72,
+    108.12,
+    35.28
+   ],
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第17行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "西长(永寿南-长武); probe inside=123, 边界按地名geocode+0.05°校准"
+  },
+  {
+   "ref": "G70",
+   "adcode": "61",
+   "rate": 0.5,
+   "bbox": [
+    109.03,
+    34.02,
+    109.4,
+    34.285
+   ],
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第18行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "西蓝(香王-白鹿塬); probe inside=124, 边界按地名geocode+0.05°校准"
+  },
+  {
+   "ref": "G70",
+   "adcode": "61",
+   "rate": 0.5,
+   "bbox": [
+    109.4,
+    33.85,
+    110.12,
+    34.05
+   ],
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第19行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "蓝商(商洛东-麻池河); probe inside=194, 边界按地名geocode+0.05°校准"
+  },
+  {
+   "ref": "G70",
+   "adcode": "61",
+   "rate": 0.7,
+   "bbox": [
+    109.6,
+    33.1,
+    110.2,
+    33.85
+   ],
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第75行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "商漫(麻池河-漫川关); probe inside=487, 边界按地名geocode+0.05°校准"
+  },
+  {
+   "ref": "G20",
+   "adcode": "61",
+   "rate": 0.5,
+   "bbox": [
+    108.87,
+    37.35,
+    110.75,
+    37.8
+   ],
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第20行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "吴靖(吴堡-靖边东); probe inside=534, 边界按地名geocode+0.05°校准"
+  },
+  {
+   "ref": "G20",
+   "adcode": "61",
+   "rate": 0.4,
+   "bbox": [
+    107.4,
+    37.35,
+    108.87,
+    37.85
+   ],
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第11行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "靖王(靖边-王圈梁); probe inside=109, 边界按地名geocode+0.05°校准"
+  },
+  {
+   "ref": "G69",
+   "adcode": "61",
+   "rate": 0.6,
+   "bbox": [
+    108.05,
+    34.42,
+    108.8,
+    35.32
+   ],
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第38,64行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "咸旬(马庄-旬邑/赤道-湫坡头); probe inside=237, 边界按地名geocode+0.05°校准"
+  },
+  {
+   "ref": "G69",
+   "adcode": "61",
+   "rate": 0.7,
+   "bbox": [
+    108.45,
+    32.02,
+    109.1,
+    32.75
+   ],
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第77行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "安岚(安康-岚皋-陕渝界); probe inside=256, 边界按地名geocode+0.05°校准"
+  },
+  {
+   "ref": "G5",
+   "adcode": "61",
+   "rate": 0.4,
+   "bbox": [
+    109.07,
+    34.4,
+    110.6,
+    35.72
+   ],
+   "source": "陕西省高速公路车辆通行费收费标准(2025-12更新, 附表第1行)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "西禹(东杨枢纽-西禹省界); probe inside=235, 边界按地名geocode+0.05°校准"
+  },
+  {
+   "ref": "G0613",
+   "adcode": "63",
+   "rate": 0.48,
+   "source": "青海省交通运输厅收费公路车辆通行费收费标准(2024-09)",
+   "source_url": "https://jtyst.qinghai.gov.cn/jtyst/2024-10/24/article_2024102409135533886.html",
+   "verified": "2026-07-18",
+   "note": "共和至玉树+花石峡大武久治(共玉/花久, 两段同档); probe x624 lng97.1-100.6 全ref纯段"
+  },
+  {
+   "ref": "S201",
+   "adcode": "63",
+   "rate": 0.48,
+   "source": "青海省交通运输厅收费公路车辆通行费收费标准(2024-09)",
+   "source_url": "https://jtyst.qinghai.gov.cn/jtyst/2024-10/24/article_2024102409135533886.html",
+   "verified": "2026-07-18",
+   "note": "川口至大河家(川大高速); probe x174 纯段"
+  },
+  {
+   "ref": "S22",
+   "adcode": "63",
+   "rate": 0.48,
+   "source": "青海省交通运输厅收费公路车辆通行费收费标准(2024-09)",
+   "source_url": "https://jtyst.qinghai.gov.cn/jtyst/2024-10/24/article_2024102409135533886.html",
+   "verified": "2026-07-18",
+   "note": "大力加山经循化至隆务峡(循隆); probe x242 纯段"
+  },
+  {
+   "ref": "S20",
+   "adcode": "63",
+   "rate": 0.48,
+   "bbox": [
+    101.55,
+    36.6,
+    101.98,
+    37.0
+   ],
+   "source": "青海省交通运输厅收费公路车辆通行费收费标准(2024-09)",
+   "source_url": "https://jtyst.qinghai.gov.cn/jtyst/2024-10/24/article_2024102409135533886.html",
+   "verified": "2026-07-18",
+   "note": "西宁至大通(宁大高速); S20多路共用, bbox圈宁大段; 大通以北回落0.45"
+  },
+  {
+   "ref": "G6",
+   "adcode": "63",
+   "rate": 0.48,
+   "bbox": [
+    101.78,
+    36.2,
+    103.0,
+    36.68
+   ],
+   "source": "青海省交通运输厅收费公路车辆通行费收费标准(2024-09)",
+   "source_url": "https://jtyst.qinghai.gov.cn/jtyst/2024-10/24/article_2024102409135533886.html",
+   "verified": "2026-07-18",
+   "note": "马场垣至平安+平安至西宁; probe inside=305"
+  },
+  {
+   "ref": "G6",
+   "adcode": "63",
+   "rate": 0.48,
+   "bbox": [
+    100.9,
+    36.32,
+    101.55,
+    36.78
+   ],
+   "source": "青海省交通运输厅收费公路车辆通行费收费标准(2024-09)",
+   "source_url": "https://jtyst.qinghai.gov.cn/jtyst/2024-10/24/article_2024102409135533886.html",
+   "verified": "2026-07-18",
+   "note": "扎麻隆至倒淌河; probe inside=284"
+  },
+  {
+   "ref": "G6",
+   "adcode": "63",
+   "rate": 0.4,
+   "bbox": [
+    94.5,
+    35.8,
+    99.1,
+    37.0
+   ],
+   "source": "青海省交通运输厅收费公路车辆通行费收费标准(2024-09)",
+   "source_url": "https://jtyst.qinghai.gov.cn/jtyst/2024-10/24/article_2024102409135533886.html",
+   "verified": "2026-07-18",
+   "note": "茶卡至格尔木; probe inside=264; 倒淌河-共和-茶卡0.45代表值不录"
+  },
+  {
+   "ref": "G0612",
+   "adcode": "63",
+   "rate": 0.55,
+   "bbox": [
+    90.2,
+    37.0,
+    92.1,
+    38.8
+   ],
+   "source": "青海省交通运输厅收费公路车辆通行费收费标准(2024-09)",
+   "source_url": "https://jtyst.qinghai.gov.cn/jtyst/2024-10/24/article_2024102409135533886.html",
+   "verified": "2026-07-18",
+   "note": "黄瓜梁至茫崖; G0612茫崖端簇, 东段(西宁-贵德方向)不受影响"
+  },
+  {
+   "ref": "G4",
+   "adcode": "42",
+   "rate": 0.4,
+   "source": "鄂交发〔2021〕6号附件2(湖北省高速公路车辆通行费客车收费标准, 省厅官网原文doc核读)",
+   "source_url": "http://jtt.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202101/t20210114_3242027.shtml",
+   "verified": "2026-07-18",
+   "note": "京珠高速(豫界—武汉—湘界)全段0.40档; probe x477; 武汉绕城共线小段随主ref, 官方绕城东北段0.55差0.15可忽略"
+  },
+  {
+   "ref": "G7011",
+   "adcode": "42",
+   "rate": 0.76,
+   "source": "鄂交发〔2021〕6号附件2(湖北省高速公路车辆通行费客车收费标准, 省厅官网原文doc核读)",
+   "source_url": "http://jtt.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202101/t20210114_3242027.shtml",
+   "verified": "2026-07-18",
+   "note": "十白高速(十堰—白河陕界); probe x298纯段(lat32.5)"
+  },
+  {
+   "ref": "G50",
+   "adcode": "42",
+   "rate": 0.64,
+   "bbox": [
+    114.55,
+    30.28,
+    115.05,
+    30.52
+   ],
+   "source": "鄂政函〔2026〕8号(省政府公报2026年第5号)",
+   "source_url": "https://www.hubei.gov.cn/xxgk/gb/202603/W020260301382580600355.pdf",
+   "verified": "2026-07-18",
+   "note": "沪渝武黄改扩建鄂州段37.4km(鄂政函〔2026〕8号); probe inside=49; source_url见公报PDF"
+  },
+  {
+   "ref": "G50",
+   "adcode": "42",
+   "rate": 0.76,
+   "bbox": [
+    108.3,
+    29.6,
+    111.3,
+    31.1
+   ],
+   "source": "鄂交发〔2021〕6号附件2(湖北省高速公路车辆通行费客车收费标准, 省厅官网原文doc核读)",
+   "source_url": "http://jtt.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202101/t20210114_3242027.shtml",
+   "verified": "2026-07-18",
+   "note": "沪蓉西+利万湖北段(宜昌以西山区, 桥隧比高); probe inside=954"
+  },
+  {
+   "ref": "G50",
+   "adcode": "42",
+   "rate": 0.4,
+   "bbox": [
+    111.3,
+    29.8,
+    116.15,
+    30.9
+   ],
+   "source": "鄂交发〔2021〕6号附件2(湖北省高速公路车辆通行费客车收费标准, 省厅官网原文doc核读)",
+   "source_url": "http://jtt.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202101/t20210114_3242027.shtml",
+   "verified": "2026-07-18",
+   "note": "汉宜+武黄+黄黄(宜昌以东); probe inside=732; 顺序在鄂州0.64段之后"
+  },
+  {
+   "ref": "G42",
+   "adcode": "42",
+   "rate": 0.76,
+   "bbox": [
+    109.9,
+    30.6,
+    111.3,
+    31.45
+   ],
+   "source": "鄂交发〔2021〕6号附件2(湖北省高速公路车辆通行费客车收费标准, 省厅官网原文doc核读)",
+   "source_url": "http://jtt.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202101/t20210114_3242027.shtml",
+   "verified": "2026-07-18",
+   "note": "宜巴(宜昌—巴东); probe inside=287"
+  },
+  {
+   "ref": "G42",
+   "adcode": "42",
+   "rate": 0.4,
+   "bbox": [
+    111.3,
+    30.55,
+    112.35,
+    31.35
+   ],
+   "source": "鄂交发〔2021〕6号附件2(湖北省高速公路车辆通行费客车收费标准, 省厅官网原文doc核读)",
+   "source_url": "http://jtt.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202101/t20210114_3242027.shtml",
+   "verified": "2026-07-18",
+   "note": "荆宜(荆门—宜昌); probe inside=250"
+  },
+  {
+   "ref": "G42",
+   "adcode": "42",
+   "rate": 0.5,
+   "bbox": [
+    112.35,
+    30.55,
+    114.05,
+    31.25
+   ],
+   "source": "鄂交发〔2021〕6号附件2(湖北省高速公路车辆通行费客车收费标准, 省厅官网原文doc核读)",
+   "source_url": "http://jtt.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202101/t20210114_3242027.shtml",
+   "verified": "2026-07-18",
+   "note": "武荆(武汉—荆门); probe inside=352"
+  },
+  {
+   "ref": "G42",
+   "adcode": "42",
+   "rate": 0.64,
+   "bbox": [
+    114.35,
+    30.85,
+    115.65,
+    31.65
+   ],
+   "source": "鄂交发〔2021〕6号附件2(湖北省高速公路车辆通行费客车收费标准, 省厅官网原文doc核读)",
+   "source_url": "http://jtt.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202101/t20210114_3242027.shtml",
+   "verified": "2026-07-18",
+   "note": "武麻(合武湖北段); probe inside=348; 武汉城区108条回落0.55"
+  },
+  {
+   "ref": "G70",
+   "adcode": "42",
+   "rate": 0.76,
+   "bbox": [
+    109.9,
+    32.4,
+    110.85,
+    33.1
+   ],
+   "source": "鄂交发〔2021〕6号附件2(湖北省高速公路车辆通行费客车收费标准, 省厅官网原文doc核读)",
+   "source_url": "http://jtt.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202101/t20210114_3242027.shtml",
+   "verified": "2026-07-18",
+   "note": "十漫(十堰—漫川关陕鄂界); probe inside=386; 与陕西侧商漫0.7衔接"
+  },
+  {
+   "ref": "G70",
+   "adcode": "42",
+   "rate": 0.4,
+   "bbox": [
+    110.85,
+    30.75,
+    114.6,
+    33.2
+   ],
+   "source": "鄂交发〔2021〕6号附件2(湖北省高速公路车辆通行费客车收费标准, 省厅官网原文doc核读)",
+   "source_url": "http://jtt.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202101/t20210114_3242027.shtml",
+   "verified": "2026-07-18",
+   "note": "襄十+孝襄; probe inside=757"
+  },
+  {
+   "ref": "G70",
+   "adcode": "42",
+   "rate": 0.4,
+   "bbox": [
+    115.4,
+    29.6,
+    116.25,
+    30.35
+   ],
+   "source": "鄂交发〔2021〕6号附件2(湖北省高速公路车辆通行费客车收费标准, 省厅官网原文doc核读)",
+   "source_url": "http://jtt.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202101/t20210114_3242027.shtml",
+   "verified": "2026-07-18",
+   "note": "黄黄共线段(黄梅); probe inside=80"
+  },
+  {
+   "ref": "G0421",
+   "adcode": "42",
+   "rate": 0.4,
+   "bbox": [
+    112.8,
+    30.1,
+    113.75,
+    32.6
+   ],
+   "source": "鄂交发〔2021〕6号附件2(湖北省高速公路车辆通行费客车收费标准, 省厅官网原文doc核读)",
+   "source_url": "http://jtt.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202101/t20210114_3242027.shtml",
+   "verified": "2026-07-18",
+   "note": "随岳北+中; probe inside=519; 南北分界lat30.10为地理推定(监利界), 置信中"
+  },
+  {
+   "ref": "G0421",
+   "adcode": "42",
+   "rate": 0.64,
+   "bbox": [
+    112.8,
+    29.4,
+    113.75,
+    30.1
+   ],
+   "source": "鄂交发〔2021〕6号附件2(湖北省高速公路车辆通行费客车收费标准, 省厅官网原文doc核读)",
+   "source_url": "http://jtt.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202101/t20210114_3242027.shtml",
+   "verified": "2026-07-18",
+   "note": "随岳南(—湘鄂界); probe inside=178"
+  },
+  {
+   "ref": "G55",
+   "adcode": "42",
+   "rate": 0.4,
+   "bbox": [
+    112.0,
+    32.05,
+    112.75,
+    32.6
+   ],
+   "source": "鄂交发〔2021〕6号附件2(湖北省高速公路车辆通行费客车收费标准, 省厅官网原文doc核读)",
+   "source_url": "http://jtt.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202101/t20210114_3242027.shtml",
+   "verified": "2026-07-18",
+   "note": "樊魏(襄阳以北); probe inside=83"
+  },
+  {
+   "ref": "G55",
+   "adcode": "42",
+   "rate": 0.5,
+   "bbox": [
+    111.9,
+    30.45,
+    112.75,
+    32.05
+   ],
+   "source": "鄂交发〔2021〕6号附件2(湖北省高速公路车辆通行费客车收费标准, 省厅官网原文doc核读)",
+   "source_url": "http://jtt.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202101/t20210114_3242027.shtml",
+   "verified": "2026-07-18",
+   "note": "襄荆; probe inside=177"
+  },
+  {
+   "ref": "G55",
+   "adcode": "42",
+   "rate": 0.76,
+   "bbox": [
+    111.9,
+    29.55,
+    112.6,
+    30.45
+   ],
+   "source": "鄂交发〔2021〕6号附件2(湖北省高速公路车辆通行费客车收费标准, 省厅官网原文doc核读)",
+   "source_url": "http://jtt.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202101/t20210114_3242027.shtml",
+   "verified": "2026-07-18",
+   "note": "荆东(荆州以南); probe inside=135"
+  },
+  {
+   "ref": "G4213",
+   "adcode": "42",
+   "rate": 0.76,
+   "bbox": [
+    114.1,
+    31.0,
+    115.65,
+    32.0
+   ],
+   "source": "鄂交发〔2021〕6号附件2(湖北省高速公路车辆通行费客车收费标准, 省厅官网原文doc核读)",
+   "source_url": "http://jtt.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202101/t20210114_3242027.shtml",
+   "verified": "2026-07-18",
+   "note": "麻安麻红段+大悟段; probe inside=191"
+  },
+  {
+   "ref": "G4213",
+   "adcode": "42",
+   "rate": 0.64,
+   "bbox": [
+    112.05,
+    31.3,
+    114.1,
+    32.3
+   ],
+   "source": "鄂交发〔2021〕6号附件2(湖北省高速公路车辆通行费客车收费标准, 省厅官网原文doc核读)",
+   "source_url": "http://jtt.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202101/t20210114_3242027.shtml",
+   "verified": "2026-07-18",
+   "note": "大随+麻竹随州西段+襄阳东段; probe inside=304; 段界为地理推定, 置信中"
+  },
+  {
+   "ref": "G4213",
+   "adcode": "42",
+   "rate": 0.76,
+   "bbox": [
+    109.4,
+    31.4,
+    112.05,
+    32.6
+   ],
+   "source": "鄂交发〔2021〕6号附件2(湖北省高速公路车辆通行费客车收费标准, 省厅官网原文doc核读)",
+   "source_url": "http://jtt.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202101/t20210114_3242027.shtml",
+   "verified": "2026-07-18",
+   "note": "麻竹宜保段+谷竹方向; probe inside=541"
+  }
+ ],
+ "crossings": [
+  {
+   "name": "上海长江隧道",
+   "fee_yuan": 20,
+   "gate": {
+    "lng": 121.692,
+    "lat": 31.347,
+    "radius_m": 900
+   },
+   "refs": [
+    "G40"
+   ],
+   "source": "沪交委等三部门收费通知附件二，浦东—长兴岛",
+   "source_url": "https://www.shanghai.gov.cn/nw12344/20200813/0001-12344_63272.html",
+   "verified": "2026-12-28"
+  },
+  {
+   "name": "上海长江大桥",
+   "fee_yuan": 30,
+   "gate": {
+    "lng": 121.751,
+    "lat": 31.442,
+    "radius_m": 900
+   },
+   "refs": [
+    "G40"
+   ],
+   "source": "沪交委等三部门收费通知附件二，长兴岛—崇明岛",
+   "source_url": "https://www.shanghai.gov.cn/nw12344/20200813/0001-12344_63272.html",
+   "verified": "2026-12-28"
+  },
+  {
+   "name": "苏通大桥",
+   "fee_yuan": 30,
+   "gate": {
+    "lng": 120.98,
+    "lat": 31.93,
+    "radius_m": 3000
+   },
+   "refs": [
+    "G15"
+   ],
+   "source": "江苏9座跨江大桥按次收费标准(苏州本地宝/扬子晚报引省定)",
+   "source_url": "http://suzhou.bendibao.com/traffic/2020117/71729.shtm",
+   "verified": "2026-07-15",
+   "note": "9座以下30元/车次; 主跨中点近似"
+  },
+  {
+   "name": "沪苏通大桥",
+   "fee_yuan": 30,
+   "gate": {
+    "lng": 120.78,
+    "lat": 31.97,
+    "radius_m": 3000
+   },
+   "refs": [
+    "S19"
+   ],
+   "source": "沪苏通大桥车辆通行费计费方法(苏州本地宝引省定)",
+   "source_url": "https://m.suzhou.bendibao.com/traffic/78402.shtm",
+   "verified": "2026-07-15",
+   "note": "9座以下30元/车次; 公铁桥公路面; 主跨中点近似"
+  },
+  {
+   "name": "江阴靖江长江隧道",
+   "fee_yuan": 25,
+   "gate": {
+    "lng": 120.219,
+    "lat": 31.943,
+    "radius_m": 900
+   },
+   "refs": [
+    "S90"
+   ],
+   "source": "江苏三部门江阴靖江过江通道征费函附件(2026-09-21)",
+   "source_url": "https://jtyst.jiangsu.gov.cn/module/download/downfile.jsp?classid=0&filename=c6698ed255d6487cb345d43512f499ad.pdf",
+   "verified": "2026-12-28",
+   "note": "2026-09-24开通，靖江西—夏港按次收费，南北接线另按里程计"
+  },
+  {
+   "name": "江阴大桥",
+   "fee_yuan": 25,
+   "gate": {
+    "lng": 120.267,
+    "lat": 31.95,
+    "radius_m": 900
+   },
+   "refs": [
+    "G2"
+   ],
+   "source": "江苏三部门江阴靖江过江通道征费函附件(2026-09-21)",
+   "source_url": "https://jtyst.jiangsu.gov.cn/module/download/downfile.jsp?classid=0&filename=c6698ed255d6487cb345d43512f499ad.pdf",
+   "verified": "2026-12-28",
+   "note": "2026-09-24起一类客车25元/次，定位于G2江阴大桥主跨"
+  },
+  {
+   "name": "润扬大桥",
+   "fee_yuan": 25,
+   "gate": {
+    "lng": 119.36,
+    "lat": 32.23,
+    "radius_m": 3000
+   },
+   "refs": [
+    "G4011"
+   ],
+   "source": "江苏9座跨江大桥按次收费标准(苏州本地宝引省定)",
+   "source_url": "http://suzhou.bendibao.com/traffic/2020117/71729.shtm",
+   "verified": "2026-07-15",
+   "note": "9座以下25元/车次; 主跨中点近似"
+  },
+  {
+   "name": "泰州大桥",
+   "fee_yuan": 25,
+   "gate": {
+    "lng": 119.79,
+    "lat": 32.29,
+    "radius_m": 4000
+   },
+   "refs": [
+    "S35"
+   ],
+   "source": "泰州大桥通车收费报道+江苏9桥收费标准",
+   "source_url": "https://www.csjcs.com/news/show/419/331245_0.html",
+   "verified": "2026-07-15",
+   "note": "小车25元/车次; 北汊主桥中点近似"
+  },
+  {
+   "name": "南京长江第二大桥",
+   "fee_yuan": 20,
+   "gate": {
+    "lng": 118.87,
+    "lat": 32.18,
+    "radius_m": 3000
+   },
+   "refs": [
+    "G2501"
+   ],
+   "source": "江苏9座跨江大桥按次收费标准(苏州本地宝引省定)",
+   "source_url": "http://suzhou.bendibao.com/traffic/2020117/71729.shtm",
+   "verified": "2026-07-15",
+   "note": "南京二/三桥/崇启20元/车次; 主跨中点近似; 南京桥隧群密集, radius 勿放大"
+  },
+  {
+   "name": "崇启大桥",
+   "fee_yuan": 20,
+   "gate": {
+    "lng": 121.64,
+    "lat": 31.73,
+    "radius_m": 4000
+   },
+   "refs": [
+    "G40"
+   ],
+   "source": "江苏9座跨江大桥按次收费标准(苏州本地宝引省定)",
+   "source_url": "http://suzhou.bendibao.com/traffic/2020117/71729.shtm",
+   "verified": "2026-07-15",
+   "note": "崇启20元/车次; 主跨中点近似"
+  },
+  {
+   "name": "五峰山大桥",
+   "fee_yuan": 35,
+   "gate": {
+    "lng": 119.65,
+    "lat": 32.26,
+    "radius_m": 3000
+   },
+   "refs": [
+    "S39"
+   ],
+   "source": "五峰山跨江大桥收费标准听证方案(人民网)",
+   "source_url": "http://js.people.com.cn/n2/2021/0511/c360303-34720200.html",
+   "verified": "2026-07-15",
+   "note": "小车35元/车次(听证方案); 公铁两用桥公路面; 主跨中点近似"
+  },
+  {
+   "name": "太湖隧道",
+   "fee_yuan": 45,
+   "gate": {
+    "lng": 120.17,
+    "lat": 31.44,
+    "radius_m": 4000
+   },
+   "refs": [
+    "G4221"
+   ],
+   "source": "苏锡常南部高速太湖隧道收费公告(无锡市政务/本地宝)",
+   "source_url": "https://bigdata.wuxi.gov.cn/doc/2021/12/31/4269510.shtml",
+   "verified": "2026-07-15",
+   "note": "1类客车整段45元/车次(原占位50, 订正); 无锡籍ETC优惠15; 隧道中点近似"
+  },
+  {
+   "name": "胶州湾大桥",
+   "fee_yuan": 30,
+   "gate": {
+    "lng": 120.21,
+    "lat": 36.15,
+    "radius_m": 6000
+   },
+   "refs": [
+    "G22"
+   ],
+   "source": "青岛市政府/半岛网2019-11降费公告(青岛至黄岛全程)",
+   "source_url": "https://news.bandao.cn/a/299656.html",
+   "verified": "2026-07-15",
+   "note": "1类客车青岛端至黄岛端全程30元/车次(2019-11起, 原50); 分段10/20; 桥面中点近似"
+  },
+  {
+   "name": "杭州湾跨海大桥",
+   "fee_yuan": 80,
+   "gate": {
+    "lng": 121.13,
+    "lat": 30.42,
+    "radius_m": 8000
+   },
+   "refs": [
+    "G15"
+   ],
+   "source": "浙交〔2020〕118号(按车型定额)+浙江在线小车80元报道",
+   "source_url": "https://zjnews.zjol.com.cn/system/2015/05/20/020658914.shtml",
+   "verified": "2026-07-15",
+   "note": "1类客车80元/车次(原为占位65, 核实后订正); 桥面中点近似"
+  },
+  {
+   "name": "虎门大桥",
+   "fee_yuan": 40,
+   "gate": {
+    "lng": 113.61,
+    "lat": 22.79,
+    "radius_m": 3000
+   },
+   "refs": [
+    "G9411"
+   ],
+   "source": "虎门大桥小客车40元/车次(1997-2029, 广东省定)",
+   "source_url": "https://www.pcauto.com.cn/cxxj/4320/43204883.html",
+   "verified": "2026-07-15",
+   "note": "1类客车40元/车次; 主跨中点近似; 北侧约10km为南沙大桥, radius 勿放大"
+  },
+  {
+   "name": "南沙大桥",
+   "fee_yuan": 42,
+   "gate": {
+    "lng": 113.58,
+    "lat": 22.9,
+    "radius_m": 3000
+   },
+   "refs": [
+    "G0425"
+   ],
+   "source": "广东省政府公布虎门二桥(南沙大桥)收费标准",
+   "source_url": "http://www.gd.gov.cn/zwgk/zcjd/mtjd/content/post_2226818.html",
+   "verified": "2026-07-15",
+   "note": "虎门二桥1类客车42元/车次; 主跨中点近似; 南侧约10km为虎门大桥, radius 勿放大"
+  },
+  {
+   "name": "深中通道",
+   "fee_yuan": 66,
+   "gate": {
+    "lng": 113.67,
+    "lat": 22.53,
+    "radius_m": 8000
+   },
+   "refs": [
+    "S31"
+   ],
+   "source": "广东省交通运输厅/发改委/财政厅深中通道通行费批复(2024-06)",
+   "source_url": "http://www.gd.gov.cn/gdywdt/dsdt/content/post_4446287.html",
+   "verified": "2026-07-15",
+   "note": "1类客车全线66元/标准车次(2024-06-30通车); 伶仃洋24km跨海, 中点近似"
+  },
+  {
+   "name": "港珠澳大桥",
+   "fee_yuan": 150,
+   "gate": {
+    "lng": 113.7,
+    "lat": 22.24,
+    "radius_m": 8000
+   },
+   "refs": [],
+   "source": "广东省人民政府批复(粤交费〔2018〕480号): 小型客车150元/车次",
+   "source_url": "http://www.gd.gov.cn/gkmlpt/content/0/147/post_147173.html",
+   "verified": "2026-07-16",
+   "note": "私家车150元/车次, 珠海侧收费站; gate 取主桥大陆水域中点; 需口岸配额/预约通行; 港段道路已随港澳数据剔除, 大陆网络仅达珠海口岸"
+  },
+  {
+   "name": "秦岭终南山隧道",
+   "fee_yuan": 20,
+   "gate": {
+    "lng": 108.97,
+    "lat": 33.88,
+    "radius_m": 4000
+   },
+   "refs": [
+    "G65"
+   ],
+   "source": "陕西省高速公路桥隧加收标准(2025-12更新, 附表)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "西柞段18.0km双洞, OSM tunnel标签+长度唯一确认"
+  },
+  {
+   "name": "包家山隧道",
+   "fee_yuan": 20,
+   "gate": {
+    "lng": 109.07,
+    "lat": 33.06,
+    "radius_m": 4000
+   },
+   "refs": [
+    "G65"
+   ],
+   "source": "陕西省高速公路桥隧加收标准(2025-12更新, 附表)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "小康段11.2km, 长度唯一确认"
+  },
+  {
+   "name": "天台山特长隧道",
+   "fee_yuan": 20,
+   "gate": {
+    "lng": 106.98,
+    "lat": 34.24,
+    "radius_m": 4000
+   },
+   "refs": [
+    "G85"
+   ],
+   "source": "陕西省高速公路桥隧加收标准(2025-12更新, 附表)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "宝坪段15.7km, 长度唯一确认"
+  },
+  {
+   "name": "石门隧道",
+   "fee_yuan": 20,
+   "gate": {
+    "lng": 106.97,
+    "lat": 33.33,
+    "radius_m": 4000
+   },
+   "refs": [
+    "G85"
+   ],
+   "source": "陕西省高速公路桥隧加收标准(2025-12更新, 附表)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "汉川段走廊最长隧道8.3km(OSM分段), 按走廊唯一性确认"
+  },
+  {
+   "name": "大巴山隧道",
+   "fee_yuan": 10,
+   "gate": {
+    "lng": 108.85,
+    "lat": 32.04,
+    "radius_m": 4000
+   },
+   "refs": [
+    "G69"
+   ],
+   "source": "陕西省高速公路桥隧加收标准(2025-12更新, 附表)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "安岚段13.8km陕渝界, 长度唯一确认"
+  },
+  {
+   "name": "秦岭灞源隧道",
+   "fee_yuan": 10,
+   "gate": {
+    "lng": 109.778,
+    "lat": 34.124,
+    "radius_m": 3000
+   },
+   "refs": [
+    "G40"
+   ],
+   "source": "陕西省高速公路桥隧加收标准(2025-12更新, 附表)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "西商段, OSM实名匹配"
+  },
+  {
+   "name": "延川黄河特大桥",
+   "fee_yuan": 10,
+   "gate": {
+    "lng": 110.4,
+    "lat": 36.791,
+    "radius_m": 3000
+   },
+   "refs": [
+    "G2211"
+   ],
+   "source": "陕西省高速公路桥隧加收标准(2025-12更新, 附表)",
+   "source_url": "https://jtyst.shaanxi.gov.cn/sfzx/sy/tzgg/202506/t20250613_3531257.html",
+   "verified": "2026-07-18",
+   "note": "延延段陕晋界黄河桥, G2211最东端"
+  },
+  {
+   "name": "军山长江大桥",
+   "fee_yuan": 10,
+   "gate": {
+    "lng": 114.149,
+    "lat": 30.368,
+    "radius_m": 2000
+   },
+   "refs": [
+    "G4"
+   ],
+   "source": "鄂交发〔2021〕6号附件2(湖北桥梁按次费)",
+   "source_url": "http://jtt.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202101/t20210114_3242027.shtml",
+   "verified": "2026-07-18",
+   "note": "武汉西南绕城; bridge标签2.8km实测@ref=G4互证"
+  },
+  {
+   "name": "荆州长江大桥",
+   "fee_yuan": 15,
+   "gate": {
+    "lng": 112.215,
+    "lat": 30.299,
+    "radius_m": 2000
+   },
+   "refs": [
+    "G55"
+   ],
+   "source": "鄂交发〔2021〕6号附件2(湖北桥梁按次费)",
+   "source_url": "http://jtt.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202101/t20210114_3242027.shtml",
+   "verified": "2026-07-18",
+   "note": "bridge标签3.4km实测@ref=G55互证"
+  },
+  {
+   "name": "黄冈长江大桥",
+   "fee_yuan": 15,
+   "gate": {
+    "lng": 114.843,
+    "lat": 30.534,
+    "radius_m": 2000
+   },
+   "refs": [
+    "S31"
+   ],
+   "source": "鄂交发〔2021〕6号附件2(湖北桥梁按次费)",
+   "source_url": "http://jtt.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202101/t20210114_3242027.shtml",
+   "verified": "2026-07-18",
+   "note": "黄鄂高速; bridge标签6.2km实测"
+  },
+  {
+   "name": "沌口长江大桥",
+   "fee_yuan": 15,
+   "gate": {
+    "lng": 114.126,
+    "lat": 30.509,
+    "radius_m": 2000
+   },
+   "refs": [
+    "S40"
+   ],
+   "source": "鄂交发〔2021〕6号附件2(湖北桥梁按次费)",
+   "source_url": "http://jtt.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202101/t20210114_3242027.shtml",
+   "verified": "2026-07-18",
+   "note": "武汉四环; bridge标签6.3km实测"
+  },
+  {
+   "name": "东荆河大桥",
+   "fee_yuan": 15,
+   "gate": {
+    "lng": 113.822,
+    "lat": 30.27,
+    "radius_m": 2000
+   },
+   "refs": [
+    "S14"
+   ],
+   "source": "鄂交发〔2021〕6号附件2(湖北桥梁按次费)",
+   "source_url": "http://jtt.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202101/t20210114_3242027.shtml",
+   "verified": "2026-07-18",
+   "note": "汉洪方向; bridge标签8.9km实测"
+  }
+ ],
+ "holidays_free": [
+  {
+   "name": "春节",
+   "from": "2026-02-15",
+   "to": "2026-02-23"
+  },
+  {
+   "name": "清明",
+   "from": "2026-04-04",
+   "to": "2026-04-06"
+  },
+  {
+   "name": "五一",
+   "from": "2026-05-01",
+   "to": "2026-05-05"
+  },
+  {
+   "name": "国庆",
+   "from": "2026-10-01",
+   "to": "2026-10-07"
+  },
+  {
+   "name": "春节",
+   "from": "2027-02-05",
+   "to": "2027-02-13"
+  },
+  {
+   "name": "清明",
+   "from": "2027-04-03",
+   "to": "2027-04-05"
+  },
+  {
+   "name": "五一",
+   "from": "2027-05-01",
+   "to": "2027-05-05"
+  },
+  {
+   "name": "国庆",
+   "from": "2027-10-01",
+   "to": "2027-10-07"
+  }
+ ]
+}

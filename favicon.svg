@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="路小算">
+  <rect width="96" height="96" rx="23" fill="#173ed3"/>
+  <path fill="#fff" d="M12 78c1-19 16-28 33-35 12-5 16-12 12-21-3-6-10-10-17-12 26 2 43 15 38 32-3 10-12 17-24 22-10 4-13 9-14 14z"/>
+  <path d="M25 78q1-9 10-15m9-6 10-5m9-6q5-4 6-10" fill="none" stroke="#173ed3" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="28" cy="28" r="14" fill="#ffda54"/>
+  <path d="m22 21 6 7 6-7m-6 7v8m-6-8h12m-12 4h12" fill="none" stroke="#162e73" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
